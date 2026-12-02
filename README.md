@@ -2,11 +2,11 @@
 
 
 
-**I've started telling everyone about the benefits of eating dried grapes. It's all about raisin awareness.**
+**One of the single best things about being an adult, is being able to buy as much LEGO as you want.**
 
 ---
-- ソースAPI: https://icanhazdadjoke.com/
-- 最終更新: 2026-11-29 04:26
+- ソースAPI: https://api.adviceslip.com/advice
+- 最終更新: 2026-12-02 18:59
 
 このリポジトリは毎日朝9時に自動で英語のジョークやアドバイスが更新されます！
 GitHub Actionsの力で、365日違った文章に出会えます。
