@@ -2,11 +2,11 @@
 
 
 
-**Don't always believe what you think.**
+**Have you heard about the film "Constipation", you probably haven't because it's not out yet.**
 
 ---
-- ソースAPI: https://api.adviceslip.com/advice
-- 最終更新: 2026-12-05 05:02
+- ソースAPI: https://icanhazdadjoke.com/
+- 最終更新: 2026-12-07 05:00
 
 このリポジトリは毎日朝9時に自動で英語のジョークやアドバイスが更新されます！
 GitHub Actionsの力で、365日違った文章に出会えます。
