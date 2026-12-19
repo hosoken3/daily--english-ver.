@@ -2,11 +2,11 @@
 
 
 
-**If you are feeling down, try holding a pencil between your top lip and your nose for five minutes.**
+**Don't put off breaking up with someone when you know you want to. Prolonging the situation only makes it worse.**
 
 ---
 - ソースAPI: https://api.adviceslip.com/advice
-- 最終更新: 2026-12-17 03:48
+- 最終更新: 2026-12-19 02:58
 
 このリポジトリは毎日朝9時に自動で英語のジョークやアドバイスが更新されます！
 GitHub Actionsの力で、365日違った文章に出会えます。
