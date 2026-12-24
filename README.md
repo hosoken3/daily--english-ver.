@@ -2,11 +2,11 @@
 
 
 
-**Don’t interrupt someone working intently on a puzzle. Chances are, you’ll hear some crosswords.**
+**Always block trolls.**
 
 ---
-- ソースAPI: https://icanhazdadjoke.com/
-- 最終更新: 2026-12-22 04:44
+- ソースAPI: https://api.adviceslip.com/advice
+- 最終更新: 2026-12-24 03:58
 
 このリポジトリは毎日朝9時に自動で英語のジョークやアドバイスが更新されます！
 GitHub Actionsの力で、365日違った文章に出会えます。
