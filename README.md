@@ -2,11 +2,11 @@
 
 
 
-**Do, or do not. There is no try.**
+**Some people eat light bulbs. They say it's a nice light snack.**
 
 ---
-- ソースAPI: https://api.adviceslip.com/advice
-- 最終更新: 2027-01-01 04:30
+- ソースAPI: https://icanhazdadjoke.com/
+- 最終更新: 2027-01-02 03:57
 
 このリポジトリは毎日朝9時に自動で英語のジョークやアドバイスが更新されます！
 GitHub Actionsの力で、365日違った文章に出会えます。
